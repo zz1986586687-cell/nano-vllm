@@ -10,7 +10,7 @@ from nanovllm.layers.linear import QKVParallelLinear, MergedColumnParallelLinear
 from nanovllm.layers.rotary_embedding import get_rope
 from nanovllm.layers.embed_head import VocabParallelEmbedding, ParallelLMHead
 
-
+#定义 Qwen3 模型的神经网络结构，让 ModelRunner 能够加载权重并执行前向计算。
 class Qwen3Attention(nn.Module):
 
     def __init__(
