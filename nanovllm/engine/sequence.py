@@ -4,6 +4,13 @@ from itertools import count
 
 from nanovllm.sampling_params import SamplingParams
 #Sequence 是一个请求在推理引擎内部的表示，负责记录它的 Token、生成状态和 KV Cache 使用情况。
+''' 主要职责：
+- 保存输入 Prompt Token。
+- 保存已经生成的 Token。
+- 维护当前请求的长度。
+- 管理请求对应的 KV Cache Block 信息。
+- 判断请求是否达到终止条件。
+'''
 
 class SequenceStatus(Enum):
     WAITING = auto()
