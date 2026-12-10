@@ -13,7 +13,7 @@ from nanovllm.utils.loader import load_model
 
 
 class ModelRunner:
-
+#负责真正调用 GPU 执行模型前向计算。
     def __init__(self, config: Config, rank: int, event: Event | list[Event]):
         self.config = config
         hf_config = config.hf_config
