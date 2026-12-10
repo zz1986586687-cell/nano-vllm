@@ -1,6 +1,6 @@
 import torch
 from torch import nn
-
+#负责根据模型输出的概率分布，选择下一个 Token。
 
 class Sampler(nn.Module):
 
