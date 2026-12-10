@@ -5,7 +5,12 @@ import triton.language as tl
 
 from flash_attn import flash_attn_varlen_func, flash_attn_with_kvcache
 from nanovllm.utils.context import get_context
-
+#负责计算 Transformer 中的 Attention，并处理 KV Cache 的读写。
+'''
+在推理阶段：
+- Prefill：处理输入序列的 Attention，并写入 KV Cache。
+- Decode：读取历史 KV Cache，计算当前 Token 的 Attention，并更新缓存。
+'''
 
 @triton.jit
 def store_kvcache_kernel(
