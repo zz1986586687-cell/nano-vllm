@@ -6,6 +6,7 @@ from nanovllm.engine.block_manager import BlockManager
 
 
 class Scheduler:
+    #Scheduler 决定每一轮让哪些请求执行，以及执行多少 Token。
 
     def __init__(self, config: Config):
         self.max_num_seqs = config.max_num_seqs
