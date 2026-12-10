@@ -10,7 +10,7 @@ from nanovllm.sampling_params import SamplingParams
 from nanovllm.engine.sequence import Sequence
 from nanovllm.engine.scheduler import Scheduler
 from nanovllm.engine.model_runner import ModelRunner
-
+#可以把它理解为整个推理系统的总调度中心：接收用户请求，把请求交给 Scheduler 安排，再让 ModelRunner 执行模型推理，最后返回生成结果
 
 class LLMEngine:
 
