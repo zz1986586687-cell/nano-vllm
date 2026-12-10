@@ -3,7 +3,7 @@ from enum import Enum, auto
 from itertools import count
 
 from nanovllm.sampling_params import SamplingParams
-
+#Sequence 是一个请求在推理引擎内部的表示，负责记录它的 Token、生成状态和 KV Cache 使用情况。
 
 class SequenceStatus(Enum):
     WAITING = auto()
