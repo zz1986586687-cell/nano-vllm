@@ -4,9 +4,8 @@ import numpy as np
 
 from nanovllm.engine.sequence import Sequence
 
-
-class Block:
 #负责管理 KV Cache 的内存块，决定请求使用哪些 Block，以及何时分配和释放。
+class Block:
     def __init__(self, block_id):
         self.block_id = block_id
         self.ref_count = 0
